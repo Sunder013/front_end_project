@@ -1,0 +1,52 @@
+{
+  "name": "IsolationForest",
+  "features": [
+    "request_rate",
+    "latency_ms",
+    "error_rate",
+    "failed_logins"
+  ],
+  "engineered_features": [
+    "maximum absolute baseline z-score",
+    "mean absolute baseline z-score"
+  ],
+  "baseline": {
+    "request_rate": [
+      40,
+      115
+    ],
+    "latency_ms": [
+      70,
+      205
+    ],
+    "error_rate": [
+      0,
+      3
+    ],
+    "failed_logins": [
+      0,
+      7
+    ]
+  },
+  "validation": {
+    "samples": 950,
+    "training_samples": 2400,
+    "seed": 42,
+    "test_seed": 751,
+    "confusion_matrix": [
+      [
+        489,
+        11
+      ],
+      [
+        0,
+        450
+      ]
+    ],
+    "precision": 0.9761388286334056,
+    "recall": 1.0,
+    "false_alert_rate": 0.022,
+    "scope": "Held-out synthetic baseline and three separated anomaly distributions; includes transparent failed-login rule."
+  },
+  "disclaimer": "Trained and evaluated on synthetic data only. An anomaly is not proof of an attack. Deviations are descriptive, not causal feature attributions."
+}

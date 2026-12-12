@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-11-11T11:57:05.800Z",
+  "engine": "PGlite PostgreSQL WASM (ephemeral in-memory database)",
+  "scope": "Exact application migration and rollback RLS tests; fixture auth.users/auth.uid and local roles only.",
+  "limitations": [
+    "Supabase Auth, OTP delivery and JWT signature verification are not exercised.",
+    "Hosted Supabase grants, configuration, PostgREST and concurrency are not exercised.",
+    "A local PASS does not establish live Supabase RLS deployment or cloud acceptance."
+  ],
+  "status": "PASS",
+  "stages": [
+    {
+      "stage": "auth_fixture",
+      "status": "PASS"
+    },
+    {
+      "stage": "exact_migration",
+      "status": "PASS"
+    },
+    {
+      "stage": "exact_rls_tests",
+      "status": "PASS"
+    },
+    {
+      "stage": "rollback_verification",
+      "status": "PASS"
+    }
+  ],
+  "postgres_version": "PostgreSQL 18.6 (PGlite 0.5.16) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+  "migrations": {
+    "202611100001_initial.sql": "408492de28b815dbcf7d35d2d29206d875286162fa589a4676104299ba2e275c",
+    "202611110002_incident_reverification.sql": "d812896dc72d252201695bdc325038aec09c1a7d8e610d4ca6b8c241444a2e97"
+  },
+  "test_sha256": "83e5e5a8f814fac8213b3b883f8c341f4a2176de3f44c9d17a6fc6e1d493c3bc"
+}

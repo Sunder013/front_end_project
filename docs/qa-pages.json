@@ -1,0 +1,338 @@
+[
+  {
+    "label": "Admin/incidents",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/incidents",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/ai",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/ai",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/approvals",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/approvals",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/demo",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/demo",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/audit",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/audit",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/settings",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/settings",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/incidents",
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/incidents",
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/ai",
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/ai",
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/approvals",
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/approvals",
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/demo",
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/demo",
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/audit",
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/audit",
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/settings",
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "Admin/settings",
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "User/alerts",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "User/alerts",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "User/activity",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "User/activity",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "User/settings",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "User/settings",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "User/alerts",
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "User/alerts",
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "User/activity",
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "User/activity",
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "User/settings",
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "User/settings",
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "public/",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "public/",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "public/login",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "public/login",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "public/register",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "public/register",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "public/verify",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "public/verify",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "public/forgot",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "public/forgot",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "public/reset",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "label": "public/reset",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  }
+]

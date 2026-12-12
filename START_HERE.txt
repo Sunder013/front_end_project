@@ -1,0 +1,32 @@
+SENTRIOVA AI | WINDOWS RELEASE
+
+1. Extract the entire ZIP into a writable folder on a 64-bit Windows PC.
+2. Double-click Start_Sentriova.cmd once. Wait for the browser to open.
+   If it stays closed, copy the address printed in the launcher window.
+3. Click Create an account. Use a sample email such as student@example.test
+   and a password of at least 8 characters. You will enter the User workspace.
+4. Leave the User signed in. Open the same address in a second browser.
+   Double-click Open_Admin_Login.cmd to view the generated administrator
+   credentials, then sign in as Admin in the second browser.
+5. Open Users in the Admin panel to see the registration. In the User
+   panel, open My Alerts. In Admin, open Demo Control and run a traffic
+   spike. Inspect the incident, then review the decision in Audit Log.
+
+Keep the launcher window open while presenting. Press Ctrl+C once to stop
+the server. If CMD asks to terminate the batch job, enter Y and press Enter.
+The package includes the built React site, Python API, model and Windows
+runtime. It uses one local address and stores accounts and history in backend/data.
+Local registration works offline without Supabase, a domain or SMTP.
+
+To move your existing local records to this release, stop both launchers.
+Copy backend/data from the old extracted folder into the new one before
+its first launch. Keep the old folder as a backup. The data folder includes
+local credentials and belongs on your own computer.
+
+If the page fails to connect, confirm the launcher is still running and
+open its exact printed address. On the sign-in page, use Retry connection.
+Appending /api/health to the launcher address should show mode "demo".
+
+PRESENT_TO_MENTOR.md contains a short presentation flow. README.md contains
+developer instructions. The app serves synthetic monitoring data and only
+changes the local simulation when an incident response is approved.

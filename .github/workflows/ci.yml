@@ -1,0 +1,46 @@
+name: Build and verify
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  local-workflows:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+          cache: pip
+          cache-dependency-path: backend/requirements.lock.txt
+      - name: Install locked dependencies
+        run: |
+          npm ci --prefix frontend
+          python -m pip install -r backend/requirements.lock.txt
+      - name: Verify model, API and permissions
+        working-directory: backend
+        run: python -m pytest -q
+      - name: Verify React and build
+        working-directory: frontend
+        run: |
+          npm test
+          npm run test:db
+          npm run check:secrets
+          npm audit --audit-level=high
+          npm run build
+          npx playwright install --with-deps chromium
+      - name: Run local browser workflows
+        run: |
+          cd backend
+          DEMO_MODE=true DEMO_QUICK_LOGIN=true python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --no-proxy-headers > /tmp/sentriova-api.log 2>&1 &
+          cd ../frontend
+          npm run dev > /tmp/sentriova-ui.log 2>&1 &
+          node -e "const wait=async()=>{for(let n=0;n<40;n++){try{const a=await fetch('http://127.0.0.1:8000/api/health');const b=await fetch('http://127.0.0.1:5173');if(a.ok&&b.ok)return;}catch{}await new Promise(r=>setTimeout(r,1000));}throw Error('Local servers did not start');};wait().catch(e=>{console.error(e);process.exit(1);});"
+          npm run test:e2e

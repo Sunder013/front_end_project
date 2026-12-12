@@ -1,0 +1,100 @@
+[
+  {
+    "role": "Admin",
+    "width": 360,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "Admin",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "Admin",
+    "width": 768,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "Admin",
+    "width": 1024,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "Admin",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "Admin",
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "Admin",
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "User",
+    "width": 360,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "User",
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "User",
+    "width": 768,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "User",
+    "width": 1024,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "User",
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "User",
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "role": "User",
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "violations": []
+  }
+]
