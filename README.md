@@ -1,5 +1,11 @@
 # Sentriova AI
 
+**Solo project by [Akula Syam Sunder](https://github.com/Sunder013)**
+
+[Watch the 70-second demo](https://github.com/Sunder013/front_end_project/raw/refs/heads/main/docs/Sentriova_Author.mp4) · [Original repository](https://github.com/Sunder013/front_end_project)
+
+© 2026 Akula Syam Sunder. All rights reserved. You may run this project for personal review or course evaluation. See [LICENSE](LICENSE) for reuse restrictions.
+
 Sentriova AI is a web app that shows how a team can spot unusual website activity and decide what to do next.
 
 Imagine an online store suddenly gets ten times its usual traffic. A flash sale could explain it. The site could also be having trouble. **Sentriova flags the change and gives a person the final decision.**

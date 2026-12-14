@@ -1,3 +1,4 @@
+# Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 """Serve the built frontend and local API from one loopback address."""
 import argparse
 import os

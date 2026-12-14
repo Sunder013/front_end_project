@@ -1,3 +1,4 @@
+# Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 """Deterministic synthetic monitoring model; no attack-identification claims."""
 import numpy as np
 from sklearn.ensemble import IsolationForest

@@ -1,3 +1,4 @@
+// Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Badge, Empty, ErrorState, Loading, PageHeading, Panel } from "../components/ui";

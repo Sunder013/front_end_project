@@ -1,3 +1,4 @@
+// Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 import { Fragment, useEffect, useState, useRef } from "react";
 import {
   NavLink,
@@ -521,8 +522,7 @@ export default function Workspace() {
           <footer className="workspace-footer">
             <span>
               <ShieldCheck size={13} />
-              SENTRIOVA AI <span className="footer-divider">/</span> Clarity.
-              Context. Control.
+              © 2026 · Developed by Akula Syam Sunder
             </span>
             <span>All times in your device timezone · synthetic data</span>
           </footer>

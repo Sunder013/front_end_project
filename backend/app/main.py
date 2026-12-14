@@ -1,3 +1,4 @@
+# Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 """Sentriova AI API. Start with uvicorn app.main:app --host 127.0.0.1."""
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone, timedelta

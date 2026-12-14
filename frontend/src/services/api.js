@@ -1,3 +1,4 @@
+// Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 import axios from "axios";
 export const api = axios.create({
   baseURL: import.meta.env.VITE_OFFLINE_WORKSPACE === "true"

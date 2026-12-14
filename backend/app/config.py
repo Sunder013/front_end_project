@@ -1,3 +1,4 @@
+# Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 """Configuration defaults fail closed; demo must be explicitly enabled."""
 import os
 from pathlib import Path

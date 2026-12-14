@@ -1,3 +1,4 @@
+# Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 """JWT validation, verified Supabase identity, and database-owned roles."""
 from fastapi import HTTPException, Request
 from fastapi.security import HTTPBearer

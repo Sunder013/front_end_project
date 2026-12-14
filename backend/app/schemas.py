@@ -1,3 +1,4 @@
+# Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 from typing import Literal
 from uuid import UUID
 from pydantic import BaseModel, ConfigDict, Field

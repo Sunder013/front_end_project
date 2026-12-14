@@ -1,3 +1,4 @@
+/* Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE. */
 :root {
   font-family: "DM Sans", sans-serif;
   color: #eaf0fa;
@@ -1618,6 +1619,7 @@ tr:last-child td {
   padding: 28px 0 24px;
 }
 .workspace-footer > span:first-child {
+  font-size: 11px;
   display: flex;
   align-items: center;
   gap: 6px;
@@ -2423,8 +2425,12 @@ summary {
     transform: scale(0.85);
     margin-block: -3px;
   }
+  .public-footer {
+    flex-wrap: wrap;
+  }
   .public-footer p {
-    display: none;
+    order: 3;
+    width: 100%;
   }
   .auth-page {
     grid-template-columns: 40% 60%;

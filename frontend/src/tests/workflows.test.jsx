@@ -1,3 +1,4 @@
+// Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 import React from "react";
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { render, screen, fireEvent, waitFor } from "@testing-library/react";

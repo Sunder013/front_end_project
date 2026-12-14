@@ -1,3 +1,4 @@
+// Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 import { useEffect, useRef, useState } from "react";
 import { Link, Navigate, useNavigate, useSearchParams } from "react-router-dom";
 import {
@@ -133,7 +134,7 @@ export function Landing() {
       <footer className="public-footer">
         <Brand />
         <p>
-          Sentriova AI - intelligent Threat Detection & Security Monitoring.
+          © 2026 · Developed by Akula Syam Sunder
         </p>
         <Link to="/login">
           Enter workspace <ArrowRight size={14} />

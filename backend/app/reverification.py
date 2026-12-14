@@ -1,3 +1,4 @@
+# Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 """Review the current simulator reading for a previously denied response."""
 from datetime import datetime, timedelta, timezone
 

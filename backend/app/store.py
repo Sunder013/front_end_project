@@ -1,3 +1,4 @@
+# Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 """Local durable simulator store, with atomic decisions and append-only audit."""
 import json
 import sqlite3

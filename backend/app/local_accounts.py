@@ -1,3 +1,4 @@
+# Sentriova AI | © 2026 Akula Syam Sunder. All rights reserved. See LICENSE.
 """Password accounts for the loopback-only presentation workspace."""
 from hashlib import pbkdf2_hmac
 from hmac import compare_digest
