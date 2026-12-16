@@ -16,6 +16,18 @@ The demo uses simulated traffic. You can try different scenarios without affecti
 
 ## How it works
 
+```mermaid
+flowchart TD
+    A([Sign in]) --> B[View dashboard]
+    B --> C[Admin simulates traffic]
+    C --> D{AI spots unusual activity?}
+    D -->|No| B
+    D -->|Yes| E[Show alert]
+    E --> F[Admin approves or rejects the suggested action]
+    F --> G[Save decision and reason]
+```
+
+
 1. **Monitor.** The dashboard shows how many requests arrive, how long the site takes to respond, how often requests fail and how many login attempts fail.
 2. **Detect.** A machine learning model looks for unusual combinations of these numbers. An alert means something deserves a closer look. It does not prove an attack.
 3. **Review.** An admin opens the incident, checks what changed and approves or rejects the suggested response with a reason.
